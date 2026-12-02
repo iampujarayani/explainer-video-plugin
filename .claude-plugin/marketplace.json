@@ -1,5 +1,5 @@
 {
   "name": "explainer-video-marketplace",
-  "owner": { "name": "claude-code-user" },
+  "owner": { "name": "iampujarayani" },
   "plugins": [{ "name": "explainer-video", "source": "./" }]
 }
