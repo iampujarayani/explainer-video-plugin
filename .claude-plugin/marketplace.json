@@ -1,0 +1,5 @@
+{
+  "name": "explainer-video-marketplace",
+  "owner": { "name": "claude-code-user" },
+  "plugins": [{ "name": "explainer-video", "source": "./" }]
+}

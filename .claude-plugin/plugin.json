@@ -1,0 +1,7 @@
+{
+  "name": "explainer-video",
+  "version": "0.1.0",
+  "description": "Generate 2D explainer videos with Manim, Remotion, or Motion Canvas",
+  "author": { "name": "Claude Code User" },
+  "license": "MIT"
+}
